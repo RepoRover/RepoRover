@@ -21,11 +21,11 @@ Schema changes are the scariest deploy most teams make. They're often reviewed a
 <!-- BFLOO-LOG:START -->
 | Last 7 days | |
 |---|---|
-| 🧱 Commits to Bfloo | **41** |
-| 🔀 Pull requests merged | **41** |
-| 🕒 Last push | 2026-12-07 |
+| 🧱 Commits to Bfloo | **24** |
+| 🔀 Pull requests merged | **24** |
+| 🕒 Last push | 2026-12-14 |
 
-<sub>Auto-updated 2026-12-07 from private repos. Code stays private until launch.</sub>
+<sub>Auto-updated 2026-12-15 from private repos. Code stays private until launch.</sub>
 <!-- BFLOO-LOG:END -->
 
 ### 🧰 What I build with
