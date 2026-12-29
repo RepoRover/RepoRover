@@ -3,7 +3,7 @@
 // commit messages, branch names or file paths, since the README is public.
 const fs = require('fs');
 
-const REPOS = ['Bfloo-App/bfloo', 'Bfloo-App/web-client-dashboard'];
+const REPOS = ['bfloo-crew/bfloo'];
 const DAYS = 7;
 const START = '<!-- BFLOO-LOG:START -->';
 const END = '<!-- BFLOO-LOG:END -->';
@@ -41,7 +41,7 @@ module.exports = async ({ github }) => {
     `| 🔀 Pull requests merged | **${mergedPRs}** |`,
     `| 🕒 Last push | ${lastPush ? fmt(lastPush) : 'n/a'} |`,
     '',
-    `<sub>Auto-updated ${fmt(new Date())} from private repos. Code stays private until launch.</sub>`,
+    `<sub>Auto-updated ${fmt(new Date())} from the Bfloo CLI's repository.</sub>`,
     END,
   ].join('\n');
 

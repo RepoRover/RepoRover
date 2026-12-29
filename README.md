@@ -1,20 +1,31 @@
 ## Hey, I'm RepoRover 👋
 
-Ex-professional swimmer, BEng in Information Technology (Oulu University of Applied Sciences, 2026), now building **[Bfloo](https://github.com/Bfloo-App)** full-time.
+Ex-professional swimmer, BEng in Information Technology (Oulu University of Applied Sciences, 2026), now building **[Bfloo](https://github.com/bfloo-crew/bfloo)** full-time.
 
-My bachelor's thesis was _Unified Database Management: Integrating Visual Modelling and AI Agents_. Bfloo is where that work ships.
+My bachelor's thesis was _Unified Database Management: Integrating Visual Modelling and AI Agents_. Bfloo grew out of that work.
 
-> **Bfloo keeps your PostgreSQL schema in one readable file and shows every change as a picture, with its risks, before applying it safely to any of your databases.**
+> **Bfloo shows what a migration will do to your PostgreSQL database before it runs.**
 
-Schema changes are the scariest deploy most teams make. They're often reviewed as raw SQL diffs and you only find out what broke after it runs. Bfloo makes every migration something you can _see_ and _reason about_ before it touches production.
+Schema changes are the scariest deploy most teams make. They're often reviewed as raw SQL diffs and you only find out what broke after it runs. The Bfloo CLI is open source and catches it earlier:
+
+- **In the pull request,** it replays your migrations on a throwaway PostgreSQL and says which steps destroy data or make a busy table wait.
+- **Before a deploy,** it checks that the target database hasn't drifted from your migrations, and blocks a dangerous change.
+
+It works with the migrations you already have, from Drizzle, Prisma or dbmate, and it never changes your database.
+
+```bash
+brew install bfloo-crew/tap/bfloo
+```
+
+New here? Start with **[Getting started](https://github.com/bfloo-crew/bfloo/blob/main/manual/cli/getting-started.md)**.
 
 ### 🛣️ Roadmap
 
-- [ ] **Open-source CLI** · first public release, **end of November 2026**
-- [ ] **Dashboard** · visual schema history & change review for teams
-- [ ] **Website** · docs, guides, and early access
+- [x] **Open-source CLI** · out since December 2026, see the [latest release](https://github.com/bfloo-crew/bfloo/releases/latest)
+- [ ] **Bfloo app** · for teams: a record of every run, and a picture of what each one changed
+- [ ] **Documentation site** · until it's live, the [manual](https://github.com/bfloo-crew/bfloo/blob/main/manual/cli/README.md) is in the CLI's repository
 
-⭐ Follow **[@Bfloo-App](https://github.com/Bfloo-App)** to catch the CLI launch.
+⭐ Star **[bfloo-crew/bfloo](https://github.com/bfloo-crew/bfloo)** to follow along. Questions and ideas are welcome in its [Discussions](https://github.com/bfloo-crew/bfloo/discussions).
 
 ### 🔨 Build log
 
@@ -25,7 +36,7 @@ Schema changes are the scariest deploy most teams make. They're often reviewed a
 | 🔀 Pull requests merged | **3** |
 | 🕒 Last push | 2026-12-28 |
 
-<sub>Auto-updated 2026-12-28 from private repos. Code stays private until launch.</sub>
+<sub>Auto-updated 2026-12-28 from the Bfloo CLI's repository.</sub>
 <!-- BFLOO-LOG:END -->
 
 ### 🧰 What I build with
